@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You My Love 💕</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SCREEN 1: Opening -->
+  <div id="screen1" class="screen active">
+    <div class="stars" id="stars"></div>
+    <div class="petals-container" id="petals"></div>
+    <div class="opening-content">
+      <div class="heart-pulse">💗</div>
+      <h1 class="title-text">
+        <span class="word" style="--i:0">This</span>
+        <span class="word" style="--i:1">is</span>
+        <span class="word" style="--i:2">for</span>
+        <span class="word" style="--i:3">you</span>
+        <br/>
+        <span class="word accent" style="--i:4">my</span>
+        <span class="word accent" style="--i:5">love</span>
+      </h1>
+      <p class="subtitle">✨ A little something from the heart ✨</p>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
+
+  <!-- SCREEN 2 -->
+  <div id="screen2" class="screen">
+    <div class="stars" id="stars2"></div>
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <div class="screen2-layout">
+
+      <!-- ★ YOUR BOUQUET IMAGE GOES HERE ★
+           Replace "your-bouquet.png" with your actual image filename.
+           Put the image file in the same folder as index.html.
+           The image is already styled: centred, max 460px wide,
+           auto height, with a soft glow. Just swap the src! -->
+      <div class="bouquet-wrap">
+        <img
+          src="bouquet.png"
+          alt="Rose Bouquet"
+          class="bouquet-img"
+          onerror="this.style.display='none';document.getElementById('bouquet-placeholder').style.display='flex';"
+        />
+        <!-- Placeholder shown only if image not found yet -->
+        <div id="bouquet-placeholder" class="bouquet-placeholder">
+          <span>🌹</span>
+          <p>Place your bouquet image here<br/><small>Rename it <code>your-bouquet.png</code> and put it in the same folder</small></p>
+        </div>
+      </div>
+
+      <!-- Message Card -->
+      <div class="love-message" id="loveMessage">
+        <div class="message-inner">
+          <h2 class="love-text">I love you so much</h2>
+          <span class="name-text">Ammu 💗</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
